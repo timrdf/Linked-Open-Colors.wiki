@@ -57,7 +57,7 @@ In file included from _imagingtk.c:19:
     * `open PyYAML-3.11.tar.gz && cd PyYAML-3.11`
     * `sudo python setup.py install`
     * (skipping LibYAML bindings option)
-* [Google App Engine Python SDK](https://cloud.google.com/appengine/docs/python/release-notes) - Windows Installer 1.8.1  
+* [Google App Engine Python SDK](https://cloud.google.com/appengine/docs/python/release-notes) 
     * [Deprecated downloads](https://code.google.com/p/googleappengine/downloads/list?q=label:Deprecated)
     * [GoogleAppEngineLauncher-1.8.1.dmg](https://code.google.com/p/googleappengine/downloads/detail?name=GoogleAppEngineLauncher-1.8.1.dmg&can=4&q=)
     * Open `GoogleAppEngineLauncher.app` (Right-click > Open on `GoogleAppEngineLauncher.app` will let you bypass the not signed warning dialog).
