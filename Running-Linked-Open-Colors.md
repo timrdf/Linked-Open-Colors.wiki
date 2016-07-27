@@ -52,6 +52,7 @@ In file included from _imagingtk.c:19:
       'X11/Xlib.h' file not found
 #       include <X11/Xlib.h>
 ```
+    * http://apple.stackexchange.com/a/240667
 * [per](http://pyyaml.org/wiki/PyYAML), curl http://pyyaml.org/download/pyyaml/PyYAML-3.11.tar.gz
     * `open PyYAML-3.11.tar.gz && cd PyYAML-3.11`
     * `sudo python setup.py install`
