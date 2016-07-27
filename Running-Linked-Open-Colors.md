@@ -53,3 +53,11 @@ Now you can run the code as instructed in the [README](https://github.com/timrdf
     * [Deprecated downloads](https://code.google.com/p/googleappengine/downloads/list?q=label:Deprecated)
     * [GoogleAppEngineLauncher-1.8.1.dmg](https://code.google.com/p/googleappengine/downloads/detail?name=GoogleAppEngineLauncher-1.8.1.dmg&can=4&q=)
     * Open `GoogleAppEngineLauncher.app` (Right-click > Open on `GoogleAppEngineLauncher.app` will let you bypass the not signed warning dialog).
+* curl http://effbot.org/downloads/Imaging-1.1.7.tar.gz
+
+```
+In file included from _imagingtk.c:19:
+/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.11.sdk/usr/include/tk.h:78:11: fatal error: 
+      'X11/Xlib.h' file not found
+#       include <X11/Xlib.h>
+```
