@@ -45,6 +45,7 @@ Now you can run the code as instructed in the [README](https://github.com/timrdf
 * Hoping that Python 2.7.10 works, b/c that's what I have...
 * `sudo pip install Django==1.2`
 * curl http://effbot.org/downloads/Imaging-1.1.7.tar.gz
+    * `cd Imaging-1.1.7 && sudo python setup.py install`
 ```
 In file included from _imagingtk.c:19:
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.11.sdk/usr/include/tk.h:78:11: fatal error: 
