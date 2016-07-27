@@ -11,7 +11,7 @@ Disclaimer: I've only tested this on Windows, I can't guarantee it will work on 
 ### Download
 * [Python 2.7.1](https://www.python.org/download/releases/2.7.1/)
 * Django 1.2
-* [Python Imaging Library](http://www.pythonware.com/products/pil/)
+* [Python Imaging Library 1.1.7 for Python 2.7 (Windows only)](http://www.pythonware.com/products/pil/)
 * [PyYAML](http://pyyaml.org/wiki/PyYAML)
 * [Google App Engine 1.8.1](https://code.google.com/p/googleappengine/downloads/detail?name=GoogleAppEngine-1.8.1.msi&can=4&q=)
 * [Google App Engine SDK 1.4.3](https://code.google.com/p/googleappengine/downloads/detail?name=google_appengine_prerelease_1_4_3.zip&can=4&q=)
