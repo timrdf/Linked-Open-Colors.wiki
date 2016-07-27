@@ -44,7 +44,13 @@ Now you can run the code as instructed in the [README](https://github.com/timrdf
 
 * Hoping that Python 2.7.10 works, b/c that's what I have...
 * `sudo pip install Django==1.2`
-* ???
+* curl http://effbot.org/downloads/Imaging-1.1.7.tar.gz
+```
+In file included from _imagingtk.c:19:
+/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.11.sdk/usr/include/tk.h:78:11: fatal error: 
+      'X11/Xlib.h' file not found
+#       include <X11/Xlib.h>
+```
 * [per](http://pyyaml.org/wiki/PyYAML), curl http://pyyaml.org/download/pyyaml/PyYAML-3.11.tar.gz
     * `open PyYAML-3.11.tar.gz && cd PyYAML-3.11`
     * `sudo python setup.py install`
@@ -53,11 +59,3 @@ Now you can run the code as instructed in the [README](https://github.com/timrdf
     * [Deprecated downloads](https://code.google.com/p/googleappengine/downloads/list?q=label:Deprecated)
     * [GoogleAppEngineLauncher-1.8.1.dmg](https://code.google.com/p/googleappengine/downloads/detail?name=GoogleAppEngineLauncher-1.8.1.dmg&can=4&q=)
     * Open `GoogleAppEngineLauncher.app` (Right-click > Open on `GoogleAppEngineLauncher.app` will let you bypass the not signed warning dialog).
-* curl http://effbot.org/downloads/Imaging-1.1.7.tar.gz
-
-```
-In file included from _imagingtk.c:19:
-/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.11.sdk/usr/include/tk.h:78:11: fatal error: 
-      'X11/Xlib.h' file not found
-#       include <X11/Xlib.h>
-```
