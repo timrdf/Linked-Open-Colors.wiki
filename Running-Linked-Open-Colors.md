@@ -44,3 +44,7 @@ Now you can run the code as instructed in the README:
 
 * Hoping that Python 2.7.10 works, b/c that's what I have...
 * `sudo pip install Django==1.2`
+* ???
+* http://pyyaml.org/download/pyyaml/PyYAML-3.11.tar.gz
+** `open PyYAML-3.11.tar.gz`
+** hi
