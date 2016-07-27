@@ -46,7 +46,7 @@ Now you can run the code as instructed in the [README](https://github.com/timrdf
 * `sudo pip install Django==1.2`
 * curl http://effbot.org/downloads/Imaging-1.1.7.tar.gz
     * `cd Imaging-1.1.7 && sudo python setup.py install`
-    * [per](http://apple.stackexchange.com/a/240667), `sudo xcode-select --install`
+    * [per](http://apple.stackexchange.com/a/240667), `sudo xcode-select --install` to overcome error:
 ```
 In file included from _imagingtk.c:19:
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.11.sdk/usr/include/tk.h:78:11: fatal error: 
