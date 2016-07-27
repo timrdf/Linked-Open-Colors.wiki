@@ -61,3 +61,4 @@ In file included from _imagingtk.c:19:
     * [Deprecated downloads](https://code.google.com/p/googleappengine/downloads/list?q=label:Deprecated)
     * [GoogleAppEngineLauncher-1.8.1.dmg](https://code.google.com/p/googleappengine/downloads/detail?name=GoogleAppEngineLauncher-1.8.1.dmg&can=4&q=)
     * Open `GoogleAppEngineLauncher.app` (Right-click > Open on `GoogleAppEngineLauncher.app` will let you bypass the not signed warning dialog).
+* Download [google_appengine_prerelease_1_4_3.zip](https://code.google.com/p/googleappengine/downloads/detail?name=google_appengine_prerelease_1_4_3.zip&can=4&q=)
