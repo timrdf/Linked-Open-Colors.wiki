@@ -8,7 +8,7 @@ Since this code is from 2011, it does not work with today's versions of software
 
 Disclaimer: I've only tested this on Windows, I can't guarantee it will work on a different OS.
 
-###Download
+### Download
 * [Python 2.7.1](https://www.python.org/download/releases/2.7.1/)
 * Django 1.2
 * [Python Imaging Library](http://www.pythonware.com/products/pil/)
@@ -16,7 +16,9 @@ Disclaimer: I've only tested this on Windows, I can't guarantee it will work on 
 * [Google App Engine 1.8.1](https://code.google.com/p/googleappengine/downloads/detail?name=GoogleAppEngine-1.8.1.msi&can=4&q=)
 * [Google App Engine SDK 1.4.3](https://code.google.com/p/googleappengine/downloads/detail?name=google_appengine_prerelease_1_4_3.zip&can=4&q=)
 
-###Set up
+### Set up
+
+#### Windows
 * Download Python 2.7.1 from the download links
 * Make sure Python is added to your path
     * Check using "echo %PATH%" (without quotations) in your command line
@@ -37,3 +39,7 @@ Now you can run the code as instructed in the README:
     * ln -s \path\to\google_appengine .google_appengine
 * Now you can launch it:
     * python manage.py runserver
+
+#### MacOS
+
+* Hoping that Python 2.7.10 works...
