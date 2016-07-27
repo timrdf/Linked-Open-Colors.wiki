@@ -85,3 +85,5 @@ INFO:root:Running application linkedopencolors on port 8000: http://localhost:80
     import _io
 ImportError: No module named _io
 ```
+
+[one](http://stackoverflow.com/questions/23176697/importerror-no-module-named-io-in-ubuntu-14-04) and [two](http://www.dangtrinh.com/2015/10/importerror-no-module-named-io-in.html) both point to virtualenv python version issue, which I've touched upon [in DataFAQs](https://github.com/timrdf/DataFAQs/wiki/SADI-Semantic-Web-Services-framework#sadi-using-sadipy-take-2) and [Prizms](https://github.com/timrdf/prizms/wiki/flod).
