@@ -21,8 +21,8 @@ Disclaimer: I've only tested this on Windows, I can't guarantee it will work on 
 #### Windows
 * Download Python 2.7.1 from the download links
 * Make sure Python is added to your path
-    * Check using "echo %PATH%" (without quotations) in your command line
-    * If it is not present use "set PATH=%PATH%;\path\to\Python2.7.1;\path\to\Python2.7.1\Scripts;" (without quotations)
+    * Check using `echo %PATH%` in your command line
+    * If it is not present use `set PATH=%PATH%;\path\to\Python2.7.1;\path\to\Python2.7.1\Scripts;`
 * Download Django 1.2
     * easily done using `pip install Django==1.2` (without quotations)
     * if that does not work, you can use `python -m pip install Django==1.2`
