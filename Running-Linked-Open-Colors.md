@@ -49,4 +49,4 @@ Now you can run the code as instructed in the README:
     * `open PyYAML-3.11.tar.gz && cd PyYAML-3.11`
     * `sudo python setup.py install`
     * (skipping LibYAML bindings option)
-* [Google App Engine Python SDK](https://cloud.google.com/appengine/downloads) - Windows Installer 1.8.1
+* [Google App Engine Python SDK](https://cloud.google.com/appengine/docs/python/release-notes) - Windows Installer 1.8.1
