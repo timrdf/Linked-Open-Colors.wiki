@@ -43,4 +43,4 @@ Now you can run the code as instructed in the README:
 #### MacOS
 
 * Hoping that Python 2.7.10 works...
-* `pip install Django==1.2`
+* `sudo pip install Django==1.2`
