@@ -67,3 +67,15 @@ In file included from _imagingtk.c:19:
     * `git clone git@github.com:timrdf/Linked-Open-Colors.git`
     * `cd Linked-Open-Colors`
     * `ln -s /Users/me/utilities/google-app-engine/1.4.3/google_appengine  .google_appengine`
+
+```
+bash-3.2$ python manage.py runserver
+WARNING:root:Could not read datastore data from /var/folders/mk/0rfxc4hs5dj4wtjm2h_cr3r40000gq/T/django_linkedopencolors.datastore
+INFO:root:Connecting to SQLite database '' with file '/var/folders/mk/0rfxc4hs5dj4wtjm2h_cr3r40000gq/T/dev_appserver.rdbms'
+INFO:google.appengine.tools.appengine_rpc:Server: appengine.google.com
+Allow dev_appserver to check for updates on startup? (Y/n): n
+dev_appserver will not check for updates on startup.  To change this setting, edit /Users/me/.appcfg_nag
+WARNING:root:Could not read datastore data from /var/folders/mk/0rfxc4hs5dj4wtjm2h_cr3r40000gq/T/django_linkedopencolors.datastore
+INFO:root:Connecting to SQLite database '' with file '/var/folders/mk/0rfxc4hs5dj4wtjm2h_cr3r40000gq/T/dev_appserver.rdbms'
+INFO:root:Running application linkedopencolors on port 8000: http://localhost:8000
+```
