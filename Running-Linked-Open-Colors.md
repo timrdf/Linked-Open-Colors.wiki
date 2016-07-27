@@ -25,7 +25,7 @@ Disclaimer: I've only tested this on Windows, I can't guarantee it will work on 
     * If it is not present use "set PATH=%PATH%;\path\to\Python2.7.1;\path\to\Python2.7.1\Scripts;" (without quotations)
 * Download Django 1.2
     * easily done using `pip install Django==1.2` (without quotations)
-    * if that does not work, you can use "python -m pip install Django==1.2" (without quotations)
+    * if that does not work, you can use `python -m pip install Django==1.2`
 * Run Python Imaging Library installer
 * Run PyYAML installer
 * Run Google App Engine 1.8.1.msi
