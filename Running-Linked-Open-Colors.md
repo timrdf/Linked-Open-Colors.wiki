@@ -79,3 +79,9 @@ WARNING:root:Could not read datastore data from /var/folders/mk/0rfxc4hs5dj4wtjm
 INFO:root:Connecting to SQLite database '' with file '/var/folders/mk/0rfxc4hs5dj4wtjm2h_cr3r40000gq/T/dev_appserver.rdbms'
 INFO:root:Running application linkedopencolors on port 8000: http://localhost:8000
 ```
+
+```
+  File "/System/Library/Frameworks/Python.framework/Versions/2.7/lib/python2.7/io.py", line 51, in <module>
+    import _io
+ImportError: No module named _io
+```
