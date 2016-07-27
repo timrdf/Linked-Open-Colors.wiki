@@ -36,9 +36,9 @@ Disclaimer: I've only tested this on Windows, I can't guarantee it will work on 
 
 Now you can run the code as instructed in the README:
 * For Google App Engine SDK, you should run:
-    * ln -s \path\to\google_appengine .google_appengine
+    * `ln -s \path\to\google_appengine .google_appengine`
 * Now you can launch it:
-    * python manage.py runserver
+    * `python manage.py runserver`
 
 #### MacOS
 
