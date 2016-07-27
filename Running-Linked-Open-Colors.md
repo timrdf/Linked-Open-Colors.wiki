@@ -24,7 +24,7 @@ Disclaimer: I've only tested this on Windows, I can't guarantee it will work on 
     * Check using "echo %PATH%" (without quotations) in your command line
     * If it is not present use "set PATH=%PATH%;\path\to\Python2.7.1;\path\to\Python2.7.1\Scripts;" (without quotations)
 * Download Django 1.2
-    * easily done using "pip install Django==1.2" (without quotations)
+    * easily done using `pip install Django==1.2` (without quotations)
     * if that does not work, you can use "python -m pip install Django==1.2" (without quotations)
 * Run Python Imaging Library installer
 * Run PyYAML installer
@@ -43,3 +43,4 @@ Now you can run the code as instructed in the README:
 #### MacOS
 
 * Hoping that Python 2.7.10 works...
+* `pip install Django==1.2`
