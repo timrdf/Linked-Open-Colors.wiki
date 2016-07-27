@@ -46,13 +46,13 @@ Now you can run the code as instructed in the [README](https://github.com/timrdf
 * `sudo pip install Django==1.2`
 * curl http://effbot.org/downloads/Imaging-1.1.7.tar.gz
     * `cd Imaging-1.1.7 && sudo python setup.py install`
+    * http://apple.stackexchange.com/a/240667
 ```
 In file included from _imagingtk.c:19:
 /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.11.sdk/usr/include/tk.h:78:11: fatal error: 
       'X11/Xlib.h' file not found
 #       include <X11/Xlib.h>
 ```
-    * http://apple.stackexchange.com/a/240667
 * [per](http://pyyaml.org/wiki/PyYAML), curl http://pyyaml.org/download/pyyaml/PyYAML-3.11.tar.gz
     * `open PyYAML-3.11.tar.gz && cd PyYAML-3.11`
     * `sudo python setup.py install`
