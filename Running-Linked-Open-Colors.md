@@ -34,7 +34,7 @@ Disclaimer: I've only tested this on Windows, I can't guarantee it will work on 
 * Delete `google_appengine` folder
 * Replace with `google_appengine_prerelease_1_4_3\google_appengine` folder
 
-Now you can run the code as instructed in the README:
+Now you can run the code as instructed in the [README](https://github.com/timrdf/Linked-Open-Colors/blob/master/README.txt):
 * For Google App Engine SDK, you should run:
     * `ln -s \path\to\google_appengine .google_appengine`
 * Now you can launch it:
