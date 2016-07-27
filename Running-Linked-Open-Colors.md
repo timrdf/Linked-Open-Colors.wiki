@@ -62,4 +62,8 @@ In file included from _imagingtk.c:19:
     * [GoogleAppEngineLauncher-1.8.1.dmg](https://code.google.com/p/googleappengine/downloads/detail?name=GoogleAppEngineLauncher-1.8.1.dmg&can=4&q=)
     * Open `GoogleAppEngineLauncher.app` (Right-click > Open on `GoogleAppEngineLauncher.app` will let you bypass the not signed warning dialog).
 * Download [google_appengine_prerelease_1_4_3.zip](https://code.google.com/p/googleappengine/downloads/detail?name=google_appengine_prerelease_1_4_3.zip&can=4&q=)
-* Per [README](https://github.com/timrdf/Linked-Open-Colors/blob/master/README.txt#L37), `cd 
+    * Uncompress into `/Users/me/utilities/google-app-engine/1.4.3/google_appengine`
+* Per [README](https://github.com/timrdf/Linked-Open-Colors/blob/master/README.txt#L37)
+    * `git clone git@github.com:timrdf/Linked-Open-Colors.git`
+    * `cd Linked-Open-Colors`
+    * `ln -s /Users/me/utilities/google-app-engine/1.4.3/google_appengine  .google_appengine`
