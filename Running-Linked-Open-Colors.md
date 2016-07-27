@@ -46,5 +46,5 @@ Now you can run the code as instructed in the README:
 * `sudo pip install Django==1.2`
 * ???
 * [per](http://pyyaml.org/wiki/PyYAML), curl http://pyyaml.org/download/pyyaml/PyYAML-3.11.tar.gz
-    * `open PyYAML-3.11.tar.gz`
-    * hi
+    * `open PyYAML-3.11.tar.gz && cd PyYAML-3.11`
+    * `sudo python setup.py install`
