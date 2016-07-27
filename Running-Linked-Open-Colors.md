@@ -48,3 +48,4 @@ Now you can run the code as instructed in the README:
 * [per](http://pyyaml.org/wiki/PyYAML), curl http://pyyaml.org/download/pyyaml/PyYAML-3.11.tar.gz
     * `open PyYAML-3.11.tar.gz && cd PyYAML-3.11`
     * `sudo python setup.py install`
+    * (skipping LibYAML bindings option)
