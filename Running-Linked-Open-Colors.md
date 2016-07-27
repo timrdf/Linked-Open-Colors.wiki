@@ -28,11 +28,11 @@ Disclaimer: I've only tested this on Windows, I can't guarantee it will work on 
     * if that does not work, you can use `python -m pip install Django==1.2`
 * Run Python Imaging Library installer (TODO: which version?)
 * Run PyYAML installer
-* Run Google App Engine 1.8.1.msi
+* Run `Google App Engine 1.8.1.msi`
 * Go to folder Google App Engine was installed
-    * path is most likely C:\Program Files\Google
-* Delete google_appengine folder
-* Replace with google_appengine_prerelease_1_4_3\google_appengine folder
+    * path is most likely `C:\Program Files\Google`
+* Delete `google_appengine` folder
+* Replace with `google_appengine_prerelease_1_4_3\google_appengine` folder
 
 Now you can run the code as instructed in the README:
 * For Google App Engine SDK, you should run:
