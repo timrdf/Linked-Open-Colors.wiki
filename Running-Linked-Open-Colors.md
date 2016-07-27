@@ -52,4 +52,4 @@ Now you can run the code as instructed in the [README](https://github.com/timrdf
 * [Google App Engine Python SDK](https://cloud.google.com/appengine/docs/python/release-notes) - Windows Installer 1.8.1  
     * [Deprecated downloads](https://code.google.com/p/googleappengine/downloads/list?q=label:Deprecated)
     * [GoogleAppEngineLauncher-1.8.1.dmg](https://code.google.com/p/googleappengine/downloads/detail?name=GoogleAppEngineLauncher-1.8.1.dmg&can=4&q=)
-    * Right-clicking on the app will let you bypass the not signed warning dialog.
+    * Open `GoogleAppEngineLauncher.app` (Right-click > Open on `GoogleAppEngineLauncher.app` will let you bypass the not signed warning dialog).
